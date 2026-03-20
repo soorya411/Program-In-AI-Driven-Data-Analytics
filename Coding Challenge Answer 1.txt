@@ -1,0 +1,15 @@
+Coding Challenge for weak 1 & 2
+
+
+a) Best statistical measure is Median.
+There are missing values in Sales_Amount.
+There are some very large values like 3000000 compared to normal sales around 20000-25000.These are called outliers.
+Because of this, the mean becomes too high and does not show the real typical sales.
+The mode is not useful because most sales values are different, so no number repeats often.
+Therefore, median is better because it gives the middle value and is not affected much by very large numbers.
+
+b)=MEDIAN(IF((D2:D11="South")*(C2:C11<>""),C2:C11)) = 24500
+
+
+c)=AVERAGEIFS(C2:C11,D2:D11,"South",C2:C11,"<>") = 66366.67
+   
